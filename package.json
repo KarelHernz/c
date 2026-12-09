@@ -2,7 +2,7 @@
   "name": "campus-cafe",
   "private": true,
   "scripts": {
-    "start": "node --env-file=.env server.js",
+    "start": "node server.js",
     "dev": "node --watch --env-file=.env server.js",
     "check": "node checks.cjs",
     "test": "node checks.cjs 11 && node --test checks/reference-api.cjs",
