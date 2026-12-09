@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Campus Café</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main class="ordering">
+<header><span class="eyebrow">CAMPUS CAFÉ / ORDERS</span><h1>Something good for your break.</h1><p>Choose your lunch, then update your order if plans change.</p></header>
+<section class="panel form-panel">
+<div id="editor"><h2 id="form-title">Your order</h2><p>Fields marked * are required.</p>
+<form id="order-form">
+<label for="customerName">Name *</label><input id="customerName" name="customerName" autocomplete="name" maxlength="120" required>
+<label for="telephone">Telephone *</label><input id="telephone" name="telephone" type="tel" autocomplete="tel" maxlength="40" placeholder="+351 912 345 678" required>
+<label for="item">Menu item *</label><select id="item" name="item"><option value="sandwich">Sandwich</option><option value="salad">Salad</option><option value="soup">Soup</option></select>
+<label for="quantity">Quantity *</label><input id="quantity" name="quantity" type="number" min="1" max="10" step="1" value="1" required>
+<label for="notes">Notes</label><textarea id="notes" name="notes" maxlength="300" rows="3" placeholder="Anything we should know?"></textarea>
+<p class="note">Your telephone number is available to the kitchen for questions about your order.</p>
+<button id="submit" class="primary" type="submit">Place order</button><button id="cancel" type="button" hidden>Cancel editing</button>
+</form></div>
+<div id="summary" hidden><h2>Your saved order</h2><dl id="details"></dl><div class="actions"><button id="edit" type="button">Edit order</button></div></div>
+<p id="message" role="status" aria-live="polite"></p>
+<div class="actions"><button id="retry" type="button" hidden>Retry loading</button><button id="new" type="button" hidden>New order</button></div>
+<p class="note">Your current order can be reopened by reloading this tab. All orders can also be opened from the orders list. Starting a new order does not delete the previous order.</p>
+</section><p class="note"><a href="/kitchen">View and manage orders</a></p>
+</main></body></html>

@@ -1,0 +1,17 @@
+{
+  "name": "campus-cafe",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "dev": "node --watch --env-file=.env server.js",
+    "check": "node checks.cjs",
+    "test": "node checks.cjs 11 && node --test checks/reference-api.cjs",
+    "check:atlas": "node --env-file=.env check-atlas.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "mongodb": "^7.9.1"
+  }
+}

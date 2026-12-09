@@ -1,0 +1,53 @@
+Server-only challenge
+
+Read ../START-HERE.html first.
+Run npm ci and npm run check -- 0.
+Uncomment only the complete content of TODO regions, in order.
+Do not uncomment explanatory comments or change public/ or checks.
+
+TODO 01: Imports, assets, and JSON responses
+  npm run check -- 1
+  Expected: JSON status/body and path lookup
+
+TODO 02: Order validation and public fields
+  npm run check -- 2
+  Expected: Required fields, partial updates, and invalid input
+
+TODO 03: Asynchronous request-body reading
+  npm run check -- 3
+  Expected: Multiple chunks, 400, 413, and 415 responses
+
+TODO 04: Static public files
+  npm run check -- 4
+  Expected: All five public assets; no /.env access
+
+TODO 05: Create an order
+  npm run check -- 5
+  Expected: Generated ID/timestamps; invalid data never inserts
+
+TODO 06: List orders
+  npm run check -- 6
+  Expected: 25-row pages, hasNext, and page validation
+
+TODO 07: Find one order
+  npm run check -- 7
+  Expected: ObjectId conversion and 400/404 distinction
+
+TODO 08: Update an order
+  npm run check -- 8
+  Expected: Stable ID/createdAt, omitted fields, and no-op updates
+
+TODO 09: Delete one order
+  npm run check -- 9
+  Expected: One removal followed by a missing-record error
+
+TODO 10: HTTP routing and responses
+  npm run check -- 10
+  Expected: Real HTTP create/read/update/delete using a fake database
+
+TODO 11: MongoDB connection and startup
+  npm run check -- 11
+  Expected: Configuration checks and connect-before-listen with mocks
+
+After TODO 11: npm test. Then configure .env and run npm start.
+Use the full browser checklist in ../START-HERE.html.
